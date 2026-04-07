@@ -1,0 +1,64 @@
+{
+  "site": {
+    "title": "Solana Glossary",
+    "description": "The most comprehensive interactive glossary of the Solana ecosystem — 1001 terms, 3D visualization, smart search, and knowledge graph navigation.",
+    "tagline": "Explore. Learn. Build."
+  },
+  "nav": {
+    "explore": "Explore",
+    "universe": "Universe",
+    "cli": "CLI Guide",
+    "search": "Search terms...",
+    "language": "Language"
+  },
+  "hero": {
+    "badge": "1001 terms · 14 categories · i18n",
+    "title": "The Solana Universe",
+    "titleAccent": "at your fingertips",
+    "subtitle": "Explore the most comprehensive interactive glossary of the Solana ecosystem. Navigate terms, discover connections, and visualize knowledge in 3D.",
+    "cta": "Start Exploring",
+    "ctaSecondary": "View 3D Universe",
+    "stats": {
+      "terms": "Terms",
+      "categories": "Categories",
+      "connections": "Connections",
+      "languages": "Languages"
+    }
+  },
+  "explore": {
+    "title": "Explore Glossary",
+    "subtitle": "Search, filter, and discover terms from the Solana ecosystem",
+    "searchPlaceholder": "Search terms, concepts, definitions...",
+    "allCategories": "All",
+    "noResults": "No results found",
+    "noResultsHint": "Try searching for another term or clear your filters",
+    "showingResults": "Showing {count} terms",
+    "sortBy": "Sort by",
+    "sortAlpha": "A-Z",
+    "sortConnections": "Most connected"
+  },
+  "term": {
+    "definition": "Definition",
+    "category": "Category",
+    "aliases": "Also known as",
+    "relatedTerms": "Related Concepts",
+    "whyMatters": "Why it matters",
+    "backToExplorer": "Back to Explorer",
+    "viewInUniverse": "View in Universe",
+    "connections": "connections"
+  },
+  "universe": {
+    "title": "Solana Universe",
+    "subtitle": "Visualize the knowledge constellation of the Solana ecosystem",
+    "instructions": "Drag to rotate · Scroll to zoom · Click a node to explore",
+    "showAll": "Show all",
+    "showTop": "Top {count}",
+    "termCount": "{count} terms visible"
+  },
+  "footer": {
+    "powered": "Powered by",
+    "glossarySdk": "Solana Glossary SDK",
+    "builtBy": "Built by",
+    "superteam": "Superteam Brazil"
+  }
+}
